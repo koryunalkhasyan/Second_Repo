@@ -1,0 +1,27 @@
+Git Commands
+
+git config --global user.name "Koryun Alkhasyan" - համակարգչի մեջ կոնֆիգուրացնում է git-ը username
+git config --global user.email "koryun@example.com" - համակարգչի մեջ կոնֆիգուրացնում է git-ը email
+git init - ստեղծում է repository տվյալ folder-ի մեփ
+git add . - Staging area-ի մեջ ավելացնում է բոլոր փոփոխված և նոր ֆայլերը
+git add file.txt - Staging area-ի մեջ ավելացնում է  կոնկրետ ֆայլ
+git status - Ցույց է տալիս Git-ի ներկա վիճակը (unstaged files staged files untracked files current branch)
+git commit - Բացում է editor (vim/notepad) commit message գրելու համար։
+Commit-ը կատարվում է, երբ save/exit ես անում
+git commit -m "" - Ստեղծում է commit առանց editor բացելու։
+Message-ը դնում ես միանգամից
+git branch -M main - Վերանվանում է branch-ը
+git push - local commit-ները ուղարկում է remote repository
+git pull - Բերում է GitHub-ի վերջին commit-ները և merge է անում local branch-ի հետ
+git log - Ցույց է տալիս commit-ների պատմությունը
+git config --global core.editor "notepad.exe" - Կարգավորում է Git-ի default text editor-ը։
+Commit message-ները կբացվեն Notepad-ով
+git show - Ցույց է տալիս վերջին commit-ի ամբողջական ինֆոն (փոփոխված ֆայլեր patch/diff author date)կարող ենք տալ նաև commit HASH
+git reset --hard HEAD~1 - Ջնջում է վերջին commit-ը ամբողջությամբ, վերադառնալով նախորդ commit-ին
+git remote add origin URL - Քո local project-ին ավելացնում է remote repository
+git rm --cached <file>..." - Ֆայլը հանում է Git-ի tracking-ից, բայց չի ջնջում համակարգչից
+git restore --staged <file>..." - Unstage է անում ֆայլը git add-ի հակառակն է
+git revert - Ստեղծում է նոր commit, որը հակադարձում է ինչ-որ այլ commit-ի
+git remote -v - Ցուցադրում է Git-ի remote URL-ները, այսինքն՝
+որտող է Git-ը push լինում և որտեղից է pull անում։
+git clone <repo-url> կլոնավորում է git repository-ն համակարգչի մեջ
