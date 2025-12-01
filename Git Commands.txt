@@ -23,5 +23,5 @@ git rm --cached <file>..." - Ֆայլը հանում է Git-ի tracking-ից, բ
 git restore --staged <file>..." - Unstage է անում ֆայլը git add-ի հակառակն է
 git revert - Ստեղծում է նոր commit, որը հակադարձում է ինչ-որ այլ commit-ի
 git remote -v - Ցուցադրում է Git-ի remote URL-ները, այսինքն՝
-որտող է Git-ը push լինում և որտեղից է pull անում։
+որտող է Git-ը push լինում և որտեղից է pull անում
 git clone <repo-url> կլոնավորում է git repository-ն համակարգչի մեջ
